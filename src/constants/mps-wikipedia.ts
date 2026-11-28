@@ -129,7 +129,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbara_Edmonds"
   },
   "takuta-ferris": {
-    "bio": "Tākuta \"Doc\" Ferris is a New Zealand politician, currently representing Te Tai Tonga in the New Zealand House of Representatives as an independent. He was elected at the 2023 general election as a Te Pāti Māori candidate. Ferris was expelled from the party in November 2025.",
+    "bio": "Tākuta \"Doc\" Ferris is a New Zealand politician, currently representing Te Tai Tonga in the New Zealand House of Representatives as an independent. He was elected at the 2023 general election as a Te Pāti Māori candidate. Ferris was expelled from the party in November 2025. He subsequently contested the 2026 general election as an independent candidate and was unseated by New Zealand Labour Party candidate Mananui Ramsden.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/T%C4%81kuta_Ferris"
   },
   "greg-fleming": {
@@ -185,7 +185,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shane_Jones"
   },
   "mariameno-kapa-kingi": {
-    "bio": "Mariameno Kapa-Kingi is a New Zealand politician who represents Te Tai Tokerau in the New Zealand House of Representatives. After several decades in iwi social and health services, she was elected at the 2023 general election representing Te Pāti Māori.",
+    "bio": "Mariameno Kapa-Kingi is a New Zealand politician who represented Te Tai Tokerau in the New Zealand House of Representatives between 2023 and 2026. After several decades in iwi social and health services, she was elected at the 2023 general election representing Te Pāti Māori.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariameno_Kapa-Kingi"
   },
   "dana-kirkpatrick": {
@@ -293,7 +293,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mark_Patterson_(New_Zealand_politician)"
   },
   "tamatha-paul": {
-    "bio": "Tamatha-Kaye Erin Paul is a New Zealand activist and Green Party politician. She has been a Member of Parliament in the House of Representatives for the Wellington North electorate since 2023.",
+    "bio": "Tamatha-Kaye Erin Paul is a New Zealand activist and Green Party politician. She has been a Member of Parliament in the House of Representatives since 2023, first for Wellington Central, and then Wellington North since 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tamatha_Paul"
   },
   "chris-penk": {
@@ -337,11 +337,11 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Dan_Rosewarne"
   },
   "deborah-russell": {
-    "bio": "Deborah Faye Russell is a New Zealand academic and politician. She is a Member of Parliament for the Labour Party and served as Minister of Statistics and Minister Responsible for the Earthquake Commission from February to November 2023.",
+    "bio": "Deborah Faye Russell is a New Zealand academic and politician. She was a Member of Parliament for the Labour Party from 2017 to 2026, and served as Minister of Statistics and Minister Responsible for the Earthquake Commission from February to November 2023.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Deborah_Russell"
   },
   "tom-rutherford": {
-    "bio": "Tom Rutherford is a New Zealand politician and communications executive. A member of the National Party, he has served as the Member of Parliament for the Bay of Plenty since October 2023.",
+    "bio": "Tom Louis Rutherford is a New Zealand politician and communications executive. A member of the National Party, he has served as the Member of Parliament for the Bay of Plenty since October 2023.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tom_Rutherford"
   },
   "jenny-salesa": {
@@ -397,7 +397,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Teanau_Tuiono"
   },
   "phil-twyford": {
-    "bio": "Philip Stoner Twyford is a politician from New Zealand and a member of the Labour Party. He has been a Member of Parliament since 2008. He is the Labour Party MP for Te Atatū.",
+    "bio": "Philip Stoner Twyford is a politician from New Zealand and a member of the Labour Party. He has been a Member of Parliament since 2008. First elected as a list MP, he was the MP for Te Atatū from 2011 to 2026, since when he has been the MP for Henderson.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Phil_Twyford"
   },
   "sam-uffindell": {
@@ -417,7 +417,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tim_van_de_Molen"
   },
   "brooke-van-velden": {
-    "bio": "Brooke Olivia van Velden is a New Zealand politician who served as the deputy leader of ACT New Zealand from June 2020 to June 2026. She has been a member of Parliament (MP) since the 2020 general election, first as a list MP and, since 2023, the MP for Tāmaki. Van Velden currently serves in the National-led government as the 38th minister of internal affairs and 6th minister for workplace relations and safety. She is the second youngest cabinet minister in New Zealand history, being just eight days older than Phil Goff was when he became Minister of Housing after the 1984 election.",
+    "bio": "Brooke Olivia van Velden is a New Zealand politician who served as the deputy leader of ACT New Zealand from June 2020 to June 2026. She was a member of Parliament (MP) from the 2020 general election until 2026, first as a list MP and, from 2023, the MP for Tāmaki. Van Velden served in the National-led government as the 38th minister of internal affairs and 6th minister for workplace relations and safety. She was the second youngest cabinet minister in New Zealand history, being just eight days older than Phil Goff was when he became Minister of Housing after the 1984 election.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooke_van_Velden"
   },
   "ayesha-verrall": {
@@ -433,7 +433,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Rawiri_Waititi"
   },
   "vanushi-walters": {
-    "bio": "Vanushi Sitanjali Walters is a New Zealand lawyer and politician who served as Member of Parliament in the House of Representatives for the Labour Party representing the Upper Harbour electorate from 2020 to 2023. She returned to Parliament as a Labour list MP in May 2025, following the resignation of David Parker.",
+    "bio": "Vanushi Sitanjali Walters is a New Zealand lawyer and politician who served as Member of Parliament in the House of Representatives for the Labour Party representing the Upper Harbour electorate from 2020 to 2023. She returned to Parliament as a Labour list MP in May 2025, following the resignation of David Parker. She won the Waitākere electorate at the 2026 general election.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanushi_Walters"
   },
   "simon-watts": {
@@ -441,7 +441,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Simon_Watts"
   },
   "duncan-webb": {
-    "bio": "Duncan Alexander Webb is a New Zealand politician, lawyer and academic. He was a law professor at the University of Canterbury from 2000 to 2008, then became a partner at law firm Lane Neave. He was elected as a member of the New Zealand House of Representatives for Christchurch Central, representing the Labour Party, in the 2017 general election.",
+    "bio": "Duncan Alexander Webb is a New Zealand politician, lawyer and academic. He was a law professor at the University of Canterbury from 2000 to 2008, then became a partner at law firm Lane Neave. He was elected as a member of the New Zealand House of Representatives for Christchurch Central, representing the Labour Party, in the 2017 general election. He held the seat until retiring at the 2026 general election.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Duncan_Webb"
   },
   "catherine-wedd": {
@@ -469,7 +469,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Scott_Willis_(politician)"
   },
   "megan-woods": {
-    "bio": "Megan Cherie Woods is a New Zealand Labour Party politician who served as a Cabinet minister in the Sixth Labour Government and has served as member of Parliament for Wigram since 2011.",
+    "bio": "Megan Cherie Woods is a New Zealand Labour Party politician who served as a Cabinet minister in the Sixth Labour Government. She served as member of Parliament for Wigram from 2011 until the 2026 general election when she successfully stood as a list candidate only.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Megan_Woods"
   },
   "lawrence-xu-nan": {

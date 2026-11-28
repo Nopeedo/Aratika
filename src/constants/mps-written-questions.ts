@@ -526,7 +526,7 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
       },
       {
         "minister": "Minister of Justice",
-        "count": 307
+        "count": 306
       },
       {
         "minister": "Minister for the Public Service and Digitising Government",
@@ -557,7 +557,7 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 199
       },
       {
-        "minister": "Minister of Housing",
+        "minister": "Minister of Finance",
         "count": 197
       },
       {
@@ -569,12 +569,20 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 197
       },
       {
-        "minister": "Minister of Finance",
-        "count": 196
+        "minister": "Minister for Pacific Peoples",
+        "count": 194
       },
       {
         "minister": "Minister for Social Investment",
-        "count": 196
+        "count": 194
+      },
+      {
+        "minister": "Minister of Housing",
+        "count": 193
+      },
+      {
+        "minister": "Minister for Women",
+        "count": 193
       },
       {
         "minister": "Minister for the Environment",
@@ -585,19 +593,11 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 193
       },
       {
-        "minister": "Minister for Pacific Peoples",
-        "count": 192
-      },
-      {
-        "minister": "Minister for Women",
-        "count": 192
-      },
-      {
         "minister": "Minister of Internal Affairs",
-        "count": 191
+        "count": 192
       },
       {
-        "minister": "Minister for Infrastructure",
+        "minister": "Minister for Rail",
         "count": 190
       },
       {
@@ -605,7 +605,7 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 190
       },
       {
-        "minister": "Minister of Defence",
+        "minister": "Minister of Corrections",
         "count": 189
       },
       {
@@ -625,27 +625,15 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 187
       },
       {
-        "minister": "Minister of Corrections",
-        "count": 186
-      },
-      {
-        "minister": "Minister for Children",
-        "count": 186
-      },
-      {
-        "minister": "Minister for Whānau Ora",
-        "count": 186
-      },
-      {
-        "minister": "Minister of Foreign Affairs",
-        "count": 186
-      },
-      {
         "minister": "Minister for Media and Communications",
         "count": 186
       },
       {
-        "minister": "Minister for Economic Growth",
+        "minister": "Minister for Whānau Ora",
+        "count": 185
+      },
+      {
+        "minister": "Minister of Defence",
         "count": 185
       },
       {
@@ -653,7 +641,11 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 185
       },
       {
-        "minister": "Minister for Rail",
+        "minister": "Minister for Economic Growth",
+        "count": 184
+      },
+      {
+        "minister": "Minister for Children",
         "count": 184
       },
       {
@@ -665,8 +657,16 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 183
       },
       {
+        "minister": "Minister of Foreign Affairs",
+        "count": 183
+      },
+      {
         "minister": "Minister for State Owned Enterprises",
         "count": 183
+      },
+      {
+        "minister": "Minister for Infrastructure",
+        "count": 182
       },
       {
         "minister": "Minister of Revenue",
@@ -681,16 +681,20 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 172
       },
       {
+        "minister": "Minister of Police",
+        "count": 172
+      },
+      {
         "minister": "Minister for Land Information",
         "count": 171
       },
       {
-        "minister": "Minister of Police",
-        "count": 171
+        "minister": "Minister for Ethnic Communities",
+        "count": 166
       },
       {
-        "minister": "Minister for Ethnic Communities",
-        "count": 170
+        "minister": "Attorney-General",
+        "count": 161
       },
       {
         "minister": "Minister for Youth",
@@ -701,23 +705,19 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 161
       },
       {
-        "minister": "Attorney-General",
-        "count": 160
-      },
-      {
         "minister": "Minister for Courts",
-        "count": 146
+        "count": 147
       },
       {
         "minister": "Minister for Veterans",
-        "count": 143
-      },
-      {
-        "minister": "Associate Minister of Justice",
-        "count": 132
+        "count": 142
       },
       {
         "minister": "Minister for Seniors",
+        "count": 138
+      },
+      {
+        "minister": "Associate Minister of Justice",
         "count": 132
       },
       {
@@ -729,23 +729,23 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 124
       },
       {
+        "minister": "Minister for Racing",
+        "count": 117
+      },
+      {
         "minister": "Minister of Science, Innovation and Technology",
         "count": 117
+      },
+      {
+        "minister": "Minister for Regional Development",
+        "count": 116
       },
       {
         "minister": "Lead Coordination Minister for the Government's Response to the Royal Commission’s Report into Historical Abuse in State Care and in the Care of Faith-based Institutions",
         "count": 114
       },
       {
-        "minister": "Minister for Racing",
-        "count": 113
-      },
-      {
         "minister": "Minister for the Community and Voluntary Sector",
-        "count": 112
-      },
-      {
-        "minister": "Minister for Regional Development",
         "count": 112
       },
       {
@@ -2529,11 +2529,11 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 45
       },
       {
-        "minister": "Minister for Māori Development",
+        "minister": "Minister for Oceans and Fisheries",
         "count": 45
       },
       {
-        "minister": "Minister for Oceans and Fisheries",
+        "minister": "Minister for Māori Development",
         "count": 45
       },
       {
