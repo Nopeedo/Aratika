@@ -1042,12 +1042,15 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-03",
+    "lastRun": "2026-12-04",
     "parties": 12,
     "policyPages": 222,
     "blind": [
-      "nz-outdoors",
-      "alliance"
+      "green",
+      "nzfirst",
+      "tpm",
+      "top",
+      "nz-outdoors"
     ],
     "perParty": {
       "green": {
@@ -1055,7 +1058,7 @@
         "newest": "2026-12-03"
       },
       "national": {
-        "pages": 97,
+        "pages": 48,
         "newest": "2026-12-03"
       },
       "labour": {
@@ -1079,7 +1082,7 @@
         "newest": "2026-12-03"
       },
       "alcp": {
-        "pages": 10,
+        "pages": 9,
         "newest": "2026-11-20"
       },
       "animal-justice": {
@@ -1091,7 +1094,7 @@
         "newest": "2026-11-11"
       },
       "nz-outdoors": {
-        "pages": 0,
+        "pages": 19,
         "newest": null
       },
       "vision-nz": {
