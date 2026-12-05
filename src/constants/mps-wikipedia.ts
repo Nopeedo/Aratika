@@ -9,7 +9,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriini_Kaipara"
   },
   "mike-davidson": {
-    "bio": "Michael John Davidson is a New Zealand politician. He has represented the Green Party of Aotearoa New Zealand as a Member of Parliament since 6 October 2025, when he replaced Benjamin Doyle.",
+    "bio": "Michael John Davidson is a New Zealand politician. He represented the Green Party of Aotearoa New Zealand as a Member of Parliament from 6 October 2025, when he replaced Benjamin Doyle, until the 2026 general election when he was not re-elected.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mike_Davidson_(politician)"
   },
   "steve-abel": {
@@ -25,7 +25,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Miles_Anderson_(politician)"
   },
   "jamie-arbuckle": {
-    "bio": "Jamie Arthur Arbuckle is a New Zealand politician. He is currently a Member of Parliament in the New Zealand House of Representatives for the New Zealand First party.",
+    "bio": "Jamie Arthur Arbuckle is a New Zealand politician. He was a Member of Parliament in the New Zealand House of Representatives for the New Zealand First party from 2023 to 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamie_Arbuckle"
   },
   "carl-bates": {
@@ -33,7 +33,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Carl_Bates"
   },
   "andrew-bayly": {
-    "bio": "Andrew Henry Bayly is a New Zealand businessman, adventurer, and politician. He was elected to the New Zealand Parliament at the 2014 general election as the MP for Hunua, representing the New Zealand National Party. He is currently the MP for Port Waikato.",
+    "bio": "Andrew Henry Bayly is a New Zealand businessman, adventurer, and politician. He was elected to the New Zealand Parliament at the 2014 general election as the MP for Hunua, representing the New Zealand National Party, and was subsequently the MP for Port Waikato until 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Andrew_Bayly"
   },
   "camilla-belich": {
@@ -73,11 +73,11 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerry_Brownlee"
   },
   "mike-butterick": {
-    "bio": "Michael David Butterick is a New Zealand farmer and politician. He was elected as a Member of the New Zealand House of Representatives for Wairarapa, representing the National Party, in the 2023 New Zealand general election. In April 2026, Butterick became Minister for Land Information and associate Minister of Agriculture.",
+    "bio": "Michael David Butterick is a New Zealand farmer and politician. He was elected as a Member of the New Zealand House of Representatives for Wairarapa, representing the National Party, in the 2023 New Zealand general election. In April 2026, Butterick became Minister for Land Information and associate Minister of Agriculture. In the 2026 general election, Butterick was defeated.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mike_Butterick"
   },
   "mark-cameron": {
-    "bio": "Mark Stuart Cameron is a New Zealand politician and dairy farmer. He has been a member of Parliament for ACT New Zealand since the 2020 general election.",
+    "bio": "Mark Stuart Cameron is a New Zealand politician and dairy farmer. He was a member of Parliament for ACT New Zealand from the 2020 general election until 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Mark_Cameron_(politician)"
   },
   "hamish-campbell": {
@@ -129,7 +129,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbara_Edmonds"
   },
   "takuta-ferris": {
-    "bio": "Tākuta \"Doc\" Ferris is a New Zealand politician, currently representing Te Tai Tonga in the New Zealand House of Representatives as an independent. He was elected at the 2023 general election as a Te Pāti Māori candidate. Ferris was expelled from the party in November 2025. He subsequently contested the 2026 general election as an independent candidate and was unseated by New Zealand Labour Party candidate Mananui Ramsden.",
+    "bio": "Tākuta \"Doc\" Ferris is a New Zealand politician, who served one term in New Zealand House of Representatives from 2023 to 2026. He was elected at the 2023 general election as a Te Pāti Māori MP for Te Tai Tonga. He was expelled from the party in November 2025, and remained in Parliament as an independent MP. He subsequently contested the 2026 general election as an independent candidate and was unseated by the Labour candidate, Mananui Ramsden.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/T%C4%81kuta_Ferris"
   },
   "greg-fleming": {
@@ -141,11 +141,11 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Andy_Foster"
   },
   "paulo-garcia": {
-    "bio": "Paulo Reyes Garcia is a New Zealand lawyer and politician. He is a Member of Parliament in the House of Representatives for the New Zealand National Party and the first New Zealand MP of Filipino descent.",
+    "bio": "Paulo Reyes Garcia is a New Zealand lawyer and politician. He was a Member of Parliament in the House of Representatives for the New Zealand National Party from 2019 to 2022 and 2023 to 2026, and was the first New Zealand MP of Filipino descent.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Paulo_Garcia_(New_Zealand_politician)"
   },
   "julie-anne-genter": {
-    "bio": "Julie Anne Genter is a New Zealand politician. She has served as a Member of Parliament for the Green Party of Aotearoa New Zealand since 2011, first as a list member, and since 2023, for the Rongotai electorate. She served as the Minister for Women, Associate Minister for Health and Associate Minister for Transport during the first term of the Sixth Labour Government. She holds dual citizenship of New Zealand and the United States.",
+    "bio": "Julie Anne Genter is a New Zealand politician. She has served as a member of Parliament for the Green Party of Aotearoa New Zealand since 2011, first as a list member, between 2023 and 2026 as the MP for Rongotai, and since 2026 as the MP for Wellington Bays. She served as the Minister for Women, Associate Minister for Health and Associate Minister for Transport during the first term of the Sixth Labour Government. She holds dual citizenship of New Zealand and the United States.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Julie_Anne_Genter"
   },
   "paul-goldsmith": {
@@ -161,7 +161,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanan_Halbert"
   },
   "ryan-hamilton": {
-    "bio": "Ryan Alexander Hamilton is a New Zealand politician. He has been the Member of Parliament for Hamilton East representing the National Party since the 2023 general election. He was a Hamilton city councillor from 2018 until resigning following his election to Parliament.",
+    "bio": "Ryan Alexander Hamilton is a New Zealand politician. He has been the Member of Parliament for Hamilton East representing the National Party from the 2023 general election until losing his seat in 2026. He was a Hamilton city councillor from 2018 until resigning following his election to Parliament.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryan_Hamilton_(New_Zealand_politician)"
   },
   "francisco-hernandez": {
@@ -205,7 +205,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Melissa_Lee"
   },
   "nancy-lu": {
-    "bio": "Nancy Nan Lu is a New Zealand politician and Member of Parliament in the House of Representatives for the National Party.",
+    "bio": "Nancy Nan Lu is a New Zealand politician. She is a former Member of Parliament in the House of Representatives for the National Party.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nancy_Lu"
   },
   "cameron-luxton": {
@@ -233,7 +233,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Jenny_Marcroft"
   },
   "kieran-mcanulty": {
-    "bio": "Kieran Michael McAnulty is a New Zealand politician. He was first elected to the New Zealand House of Representatives in 2017, representing the New Zealand Labour Party. He was the Member of Parliament (MP) for Wairarapa between 2020 and 2023, and is currently a list MP.",
+    "bio": "Kieran Michael McAnulty is a New Zealand politician. He was first elected to the New Zealand House of Representatives in 2017, representing the New Zealand Labour Party. He was the Member of Parliament (MP) for Wairarapa between 2020 and 2023, a list MP from 2023 to 2026, and regained the Wairarapa seat at the 2026 general election.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kieran_McAnulty"
   },
   "grant-mccallum": {
@@ -261,7 +261,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Meager"
   },
   "ricardo-menendez-march": {
-    "bio": "Ricardo Menéndez March is a New Zealand activist and politician who, since 2020, is a Member of Parliament for the Green Party of Aotearoa New Zealand in the House of Representatives.",
+    "bio": "Ricardo Menéndez March is a New Zealand activist and politician. Since 2020, he has been a Member of Parliament for the Green Party of Aotearoa New Zealand in the House of Representatives.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ricardo_Men%C3%A9ndez_March"
   },
   "mark-mitchell": {
@@ -317,7 +317,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Willow-Jean_Prime"
   },
   "maureen-pugh": {
-    "bio": "Maureen Helena Pugh is a New Zealand politician. She was the mayor of Westland from 2004 to 2013. She first became a Member of Parliament for the National Party in 2016, leaving Parliament in 2017 and returning in 2018. She was initially a list MP, before winning the West Coast-Tasman electorate in 2023.",
+    "bio": "Maureen Helena Pugh is a New Zealand politician. She was the mayor of Westland from 2004 to 2013. She first became a Member of Parliament for the National Party in 2016, leaving Parliament in 2017 and returning in 2018. She was initially a list MP, before winning the West Coast-Tasman electorate in 2023. She did not seek re-election in 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Maureen_Pugh"
   },
   "priyanca-radhakrishnan": {
@@ -333,7 +333,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shane_Reti"
   },
   "dan-rosewarne": {
-    "bio": "Daniel Peter Rosewarne is a New Zealand politician and former military officer. He is a Member of Parliament in the New Zealand House of Representatives for the New Zealand Labour Party, serving between July 2022 until October 2023. Rosewarne was unseated during the 2023 New Zealand general election. Following the resignation of Labour MP Peeni Henare in March 2026, Rosewarne re-entered Parliament on the Labour Party list.",
+    "bio": "Daniel Peter Rosewarne is a New Zealand politician and former military officer. He was a Member of Parliament in the New Zealand House of Representatives for the New Zealand Labour Party, serving between July 2022 until October 2023. Rosewarne was unseated during the 2023 New Zealand general election. Following the resignation of Labour MP Peeni Henare in March 2026, Rosewarne re-entered Parliament on the Labour Party list, but he was not re-elected in 2026.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Dan_Rosewarne"
   },
   "deborah-russell": {
@@ -425,7 +425,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayesha_Verrall"
   },
   "celia-wade-brown": {
-    "bio": "Celia Margaret Wade-Brown is a New Zealand politician who has been a Green Party list MP since 19 January 2024. She previously served as the 34th mayor of Wellington, the capital city of New Zealand, from 2010 until 2016.",
+    "bio": "Celia Margaret Wade-Brown is a New Zealand politician who was a Green Party list MP from 19 January 2024 until the 2026 general election. She previously served as the 34th mayor of Wellington, the capital city of New Zealand, from 2010 until 2016.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Celia_Wade-Brown"
   },
   "rawiri-waititi": {
@@ -453,7 +453,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanessa_Weenink"
   },
   "helen-white": {
-    "bio": "Helen Ione White is a New Zealand politician. In 2020 she became a Member of Parliament in the House of Representatives for the Labour Party. In 2023, she was chosen by Labour to contest the Mount Albert electorate, previously held by former Prime Minister Jacinda Ardern. White won the seat, holding it for Labour, but by a significantly reduced margin of 18 votes.",
+    "bio": "Helen Ione Katherine White is a New Zealand politician. In 2020 she became a Member of Parliament in the House of Representatives for the Labour Party. In 2023, she was chosen by Labour to contest the Mount Albert electorate, previously held by former Prime Minister Jacinda Ardern. White won the seat, holding it for Labour, but by a significantly reduced margin of 18 votes.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Helen_White_(politician)"
   },
   "arena-williams": {
