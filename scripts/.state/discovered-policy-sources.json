@@ -499,6 +499,12 @@
         "url": "https://www.conservatives.nz/policy",
         "title": "Conservative Party Policies Overview"
       }
+    ],
+    "democracy-government": [
+      {
+        "url": "https://www.conservatives.nz/principles",
+        "title": "Conservative Party Core Principles"
+      }
     ]
   },
   "vision-nz": {
@@ -686,9 +692,9 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-10",
+    "lastRun": "2026-12-11",
     "parties": 10,
-    "policyPages": 143,
+    "policyPages": 144,
     "blind": [
       "green",
       "nzfirst",
@@ -697,12 +703,12 @@
     ],
     "perParty": {
       "green": {
-        "pages": 1,
+        "pages": 80,
         "newest": null
       },
       "national": {
-        "pages": 97,
-        "newest": "2026-12-10"
+        "pages": 48,
+        "newest": "2026-12-11"
       },
       "labour": {
         "pages": 57,
@@ -713,19 +719,19 @@
         "newest": "2026-11-25"
       },
       "nzfirst": {
-        "pages": 0,
+        "pages": 14,
         "newest": null
       },
       "tpm": {
-        "pages": 1,
+        "pages": 31,
         "newest": null
       },
       "top": {
-        "pages": 1,
+        "pages": 25,
         "newest": null
       },
       "alcp": {
-        "pages": 10,
+        "pages": 9,
         "newest": "2026-11-20"
       },
       "animal-justice": {
@@ -734,7 +740,7 @@
       },
       "conservative": {
         "pages": 16,
-        "newest": "2026-11-11"
+        "newest": "2026-12-11"
       },
       "nz-outdoors": {
         "pages": 19,
