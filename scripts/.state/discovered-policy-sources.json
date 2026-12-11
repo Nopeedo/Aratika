@@ -494,16 +494,20 @@
     ]
   },
   "conservative": {
-    "economy": [
-      {
-        "url": "https://www.conservatives.nz/policy",
-        "title": "Conservative Party Policies Overview"
-      }
-    ],
     "democracy-government": [
       {
         "url": "https://www.conservatives.nz/principles",
         "title": "Conservative Party Core Principles"
+      },
+      {
+        "url": "https://www.conservatives.nz/we-stand-for",
+        "title": "Conservative Party What We Stand For"
+      }
+    ],
+    "economy": [
+      {
+        "url": "https://www.conservatives.nz/policy",
+        "title": "Conservative Party Policies Overview"
       }
     ]
   },
@@ -692,9 +696,9 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-11",
+    "lastRun": "2026-12-12",
     "parties": 10,
-    "policyPages": 144,
+    "policyPages": 145,
     "blind": [
       "green",
       "nzfirst",
@@ -703,11 +707,11 @@
     ],
     "perParty": {
       "green": {
-        "pages": 80,
+        "pages": 79,
         "newest": null
       },
       "national": {
-        "pages": 48,
+        "pages": 97,
         "newest": "2026-12-11"
       },
       "labour": {
@@ -716,18 +720,18 @@
       },
       "act": {
         "pages": 11,
-        "newest": "2026-11-25"
+        "newest": "2026-12-12"
       },
       "nzfirst": {
         "pages": 14,
         "newest": null
       },
       "tpm": {
-        "pages": 31,
+        "pages": 30,
         "newest": null
       },
       "top": {
-        "pages": 25,
+        "pages": 24,
         "newest": null
       },
       "alcp": {
@@ -740,7 +744,7 @@
       },
       "conservative": {
         "pages": 16,
-        "newest": "2026-12-11"
+        "newest": "2026-12-12"
       },
       "nz-outdoors": {
         "pages": 19,
