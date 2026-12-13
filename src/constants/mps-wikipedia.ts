@@ -329,7 +329,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Suze_Redmayne"
   },
   "shane-reti": {
-    "bio": "Shane Raymond Reti is a New Zealand politician and a member of the New Zealand House of Representatives, and a Cabinet Minister with the roles of Minister for Pacific Peoples, Minister of Science, Innovation, and Technology, Minister of Universities and Minister of Statistics. He was first elected at the 2014 general election as the Member of Parliament (MP) for the Whangārei electorate. He is a member of the New Zealand National Party and served as its deputy leader from 10 November 2020 to 30 November 2021 including a period of five days as interim leader following the ousting of Judith…",
+    "bio": "Shane Raymond Reti is a New Zealand politician. He was a member of the New Zealand House of Representatives from 2014 to 2026, and served as a Cabinet Minister with the roles of Minister for Pacific Peoples, Minister of Science, Innovation, and Technology, Minister of Universities and Minister of Statistics. He was first elected at the 2014 general election as the Member of Parliament (MP) for the Whangārei electorate. He is a member of the New Zealand National Party and served as its deputy leader from 10 November 2020 to 30 November 2021 including a period of five days as interim leader…",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shane_Reti"
   },
   "dan-rosewarne": {
@@ -457,7 +457,7 @@ export const MP_WIKI: Record<string, { bio: string; wikipediaUrl: string }> = {
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Helen_White_(politician)"
   },
   "arena-williams": {
-    "bio": "Arena Hinekura Sherburd Williams is a New Zealand Labour Party politician. She has been a Member of Parliament in the House of Representatives for the Manurewa electorate since 2020.",
+    "bio": "Arena Hinekura Sherburd Williams is a New Zealand Labour Party politician who has been a Member of Parliament in the House of Representatives for the Manurewa electorate since 2020.",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Williams"
   },
   "nicola-willis": {
