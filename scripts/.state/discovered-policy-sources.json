@@ -696,7 +696,7 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-14",
+    "lastRun": "2026-12-15",
     "parties": 10,
     "policyPages": 145,
     "blind": [
@@ -707,12 +707,12 @@
     ],
     "perParty": {
       "green": {
-        "pages": 80,
+        "pages": 79,
         "newest": null
       },
       "national": {
-        "pages": 48,
-        "newest": "2026-12-11"
+        "pages": 97,
+        "newest": "2026-12-15"
       },
       "labour": {
         "pages": 57,
@@ -727,11 +727,11 @@
         "newest": null
       },
       "tpm": {
-        "pages": 31,
+        "pages": 30,
         "newest": null
       },
       "top": {
-        "pages": 25,
+        "pages": 24,
         "newest": null
       },
       "alcp": {
