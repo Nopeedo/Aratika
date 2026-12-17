@@ -1,14 +1,14 @@
 {
   "table": "content_items",
-  "rows": 10977,
+  "rows": 11008,
   "byType": {
-    "video": 3901,
-    "news": 6083,
+    "video": 3906,
+    "news": 6109,
     "candidate": 523,
     "position": 138,
     "legislation": 296,
     "poll": 36
   },
-  "contentSha256": "626aa65702b605a8",
+  "contentSha256": "2d9d637633135cf0",
   "note": "Public content only. Restore via docs/RESTORE-RUNBOOK.md. Supabase PITR is the primary backup."
 }
