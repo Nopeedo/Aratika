@@ -1056,11 +1056,14 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-22",
+    "lastRun": "2026-12-23",
     "parties": 12,
     "policyPages": 225,
     "blind": [
-      "alliance"
+      "green",
+      "nzfirst",
+      "tpm",
+      "top"
     ],
     "perParty": {
       "green": {
@@ -1068,7 +1071,7 @@
         "newest": "2026-12-22"
       },
       "national": {
-        "pages": 97,
+        "pages": 48,
         "newest": "2026-12-18"
       },
       "labour": {
@@ -1092,7 +1095,7 @@
         "newest": "2026-12-22"
       },
       "alcp": {
-        "pages": 10,
+        "pages": 9,
         "newest": "2026-11-20"
       },
       "animal-justice": {
