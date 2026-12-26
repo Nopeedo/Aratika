@@ -526,7 +526,7 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
       },
       {
         "minister": "Minister of Justice",
-        "count": 306
+        "count": 309
       },
       {
         "minister": "Minister for the Public Service and Digitising Government",
@@ -550,26 +550,30 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
       },
       {
         "minister": "Minister for Māori Development",
-        "count": 204
+        "count": 202
       },
       {
         "minister": "Minister of Conservation",
         "count": 199
       },
       {
-        "minister": "Minister of Finance",
-        "count": 197
-      },
-      {
-        "minister": "Minister of Education",
-        "count": 197
-      },
-      {
         "minister": "Minister for Regulation",
         "count": 197
       },
       {
+        "minister": "Minister of Finance",
+        "count": 196
+      },
+      {
+        "minister": "Minister of Education",
+        "count": 195
+      },
+      {
         "minister": "Minister for Pacific Peoples",
+        "count": 194
+      },
+      {
+        "minister": "Minister for Women",
         "count": 194
       },
       {
@@ -577,11 +581,11 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 194
       },
       {
-        "minister": "Minister of Housing",
+        "minister": "Minister of Internal Affairs",
         "count": 193
       },
       {
-        "minister": "Minister for Women",
+        "minister": "Minister of Housing",
         "count": 193
       },
       {
@@ -593,20 +597,12 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 193
       },
       {
-        "minister": "Minister of Internal Affairs",
+        "minister": "Minister of Corrections",
         "count": 192
-      },
-      {
-        "minister": "Minister for Rail",
-        "count": 190
       },
       {
         "minister": "Minister for Arts, Culture and Heritage",
         "count": 190
-      },
-      {
-        "minister": "Minister of Corrections",
-        "count": 189
       },
       {
         "minister": "Minister of Agriculture",
@@ -625,12 +621,12 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 187
       },
       {
-        "minister": "Minister for Media and Communications",
+        "minister": "Minister for Rail",
         "count": 186
       },
       {
-        "minister": "Minister for Whānau Ora",
-        "count": 185
+        "minister": "Minister for Media and Communications",
+        "count": 186
       },
       {
         "minister": "Minister of Defence",
@@ -641,11 +637,15 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 185
       },
       {
-        "minister": "Minister for Economic Growth",
+        "minister": "Minister for Children",
         "count": 184
       },
       {
-        "minister": "Minister for Children",
+        "minister": "Minister for Whānau Ora",
+        "count": 184
+      },
+      {
+        "minister": "Minister of Foreign Affairs",
         "count": 184
       },
       {
@@ -653,11 +653,11 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 184
       },
       {
-        "minister": "Minister of Climate Change",
+        "minister": "Minister for Economic Growth",
         "count": 183
       },
       {
-        "minister": "Minister of Foreign Affairs",
+        "minister": "Minister of Climate Change",
         "count": 183
       },
       {
@@ -673,6 +673,10 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 175
       },
       {
+        "minister": "Minister of Police",
+        "count": 173
+      },
+      {
         "minister": "Minister of Statistics",
         "count": 173
       },
@@ -681,20 +685,16 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 172
       },
       {
-        "minister": "Minister of Police",
-        "count": 172
-      },
-      {
         "minister": "Minister for Land Information",
         "count": 171
       },
       {
         "minister": "Minister for Ethnic Communities",
-        "count": 166
+        "count": 164
       },
       {
         "minister": "Attorney-General",
-        "count": 161
+        "count": 162
       },
       {
         "minister": "Minister for Youth",
@@ -706,15 +706,15 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
       },
       {
         "minister": "Minister for Courts",
-        "count": 147
+        "count": 148
       },
       {
         "minister": "Minister for Veterans",
-        "count": 142
+        "count": 143
       },
       {
         "minister": "Minister for Seniors",
-        "count": 138
+        "count": 142
       },
       {
         "minister": "Associate Minister of Justice",
@@ -729,10 +729,6 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
         "count": 124
       },
       {
-        "minister": "Minister for Racing",
-        "count": 117
-      },
-      {
         "minister": "Minister of Science, Innovation and Technology",
         "count": 117
       },
@@ -743,6 +739,10 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
       {
         "minister": "Minister for Regional Development",
         "count": 114
+      },
+      {
+        "minister": "Minister for Racing",
+        "count": 113
       },
       {
         "minister": "Minister for the Community and Voluntary Sector",
@@ -10567,13 +10567,13 @@ export const MP_WRITTEN_QUESTIONS: Record<string, MPWrittenQuestions> = {
     ],
     "recent": [
       {
-        "minister": "Associate Minister for Energy",
+        "minister": "Minister for Energy",
         "date": "2026-09-14",
         "question": "What papers, if any, did the Minister take to Cabinet during the week beginning 7 September 2026, by title and date?",
         "reply": "With the exception of Cabinet Appointments and Honours (APH) papers and minutes, all Cabinet and Cabinet committee papers and minutes must be proactively released and published online within 30 business days of final decisions being taken by Cabinet, unless there is good reason not to publish all or part of the material, or to delay the release beyond 30 business days. It is my view that the application of additional resources to answer this and similar questions now is not a good use of taxpaye…"
       },
       {
-        "minister": "Minister for Energy",
+        "minister": "Associate Minister for Energy",
         "date": "2026-09-14",
         "question": "What papers, if any, did the Minister take to Cabinet during the week beginning 7 September 2026, by title and date?",
         "reply": "With the exception of Cabinet Appointments and Honours (APH) papers and minutes, all Cabinet and Cabinet committee papers and minutes must be proactively released and published online within 30 business days of final decisions being taken by Cabinet, unless there is good reason not to publish all or part of the material, or to delay the release beyond 30 business days. It is my view that the application of additional resources to answer this and similar questions now is not a good use of taxpaye…"
