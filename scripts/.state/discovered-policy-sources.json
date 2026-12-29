@@ -696,27 +696,26 @@
     ]
   },
   "_meta": {
-    "lastRun": "2026-12-29",
+    "lastRun": "2026-12-30",
     "parties": 10,
     "policyPages": 145,
     "blind": [
       "green",
       "nzfirst",
       "tpm",
-      "top",
-      "alliance"
+      "top"
     ],
     "perParty": {
       "green": {
-        "pages": 80,
+        "pages": 79,
         "newest": null
       },
       "national": {
-        "pages": 48,
-        "newest": "2026-12-29"
+        "pages": 97,
+        "newest": "2026-12-30"
       },
       "labour": {
-        "pages": 58,
+        "pages": 57,
         "newest": "2026-12-16"
       },
       "act": {
@@ -728,11 +727,11 @@
         "newest": null
       },
       "tpm": {
-        "pages": 31,
+        "pages": 30,
         "newest": null
       },
       "top": {
-        "pages": 25,
+        "pages": 24,
         "newest": null
       },
       "alcp": {
@@ -757,7 +756,7 @@
       },
       "alliance": {
         "pages": 23,
-        "newest": "2026-12-14"
+        "newest": "2026-12-30"
       },
       "free-palestine": {
         "pages": 0,
